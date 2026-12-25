@@ -164,7 +164,7 @@
             width: 100vw;
         }
         .menu-section:not(.menu-open) .menu-inner { display: none; }
-        .menu-section:not([data-meal='brunch']) .meal-brunch, .menu-section:not([data-meal='dinner']) .meal-dinner, .menu-section[data-meal='brunch'] .menu-category:not(.meal-brunch), .menu-section[data-meal='dinner'] .menu-category:not(.meal-dinner) { display: none; }
+        .menu-section:not([data-meal='brunch']) .meal-brunch, .menu-section:not([data-meal='dinner']) .meal-dinner, .menu-section:not([data-meal='bar']) .meal-bar, .menu-section[data-meal='brunch'] .menu-category:not(.meal-brunch), .menu-section[data-meal='dinner'] .menu-category:not(.meal-dinner), .menu-section[data-meal='bar'] .menu-category:not(.meal-bar) { display: none; }
         .menu-section.menu-active .menu-inner {
             grid-template-columns: minmax(0, 1fr);
         }
@@ -968,7 +968,7 @@
                         <a class="menu-quicklink" href="#brunch-main">Brunch</a>
                         <a class="menu-quicklink" href="#insalate">Lunch</a>
                         <a class="menu-quicklink" href="#dinner-antipasti">Dinner</a>
-                        <a class="menu-quicklink" href="#giftcards">Wines &amp; cocktails</a>
+                        <a class="menu-quicklink" href="#bar-aperitivo">Bar Menu</a>
                         <a class="menu-quicklink" href="Flora_Bar_Menu_Final_v18_RGB.pdf" download target="_blank">Bar Menu PDF</a>
                         <a class="menu-quicklink" href="FLORA_Menu_9x12_Aggiornato (2) (1).pdf" download target="_blank">Food Menu PDF</a>
                     </div>
@@ -1276,132 +1276,96 @@
                     </div>
                     <div class="menu-category meal-dinner" id="dinner-antipasti">
                         <h2 class="menu-category-title">Antipasti</h2>
-                        <p class="menu-category-sub">To begin, small plates made for sharing.</p>
+                        <p class="menu-category-sub">"To share or not to share"</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Bruschetta Classica</span>
-                                        <span class="menu-item-price">$14</span>
+                                        <span class="menu-item-price">$17</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
+                                    <p class="menu-item-desc">Toasted focaccia, Evoo, heirloom tomatoes, pesto, fresh basil.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Stracciatella e Focaccia</span>
-                                        <span class="menu-item-price">$17</span>
+                                        <span class="menu-item-price">$19</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
+                                    <p class="menu-item-desc">Fresh stracciatella, Evoo, black pepper, heirloom tomatoes, toasted focaccia pesto.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Stracciatella e Focaccia 30 gr</span>
-                                        <span class="menu-item-price">$26</span>
-                                    </div>
-                                    <p class="menu-item-desc"></p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Burrata </span>
+                                        <span class="menu-item-name">The Biggest Burrata in Town</span>
                                         <span class="menu-item-price">$24</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
+                                    <p class="menu-item-desc">Burrata XXL, Evoo, mozzarella heart, tomato sauce, fresh basil.</p>
                                 </div>
                             </div>
-                            <!-- <div class="menu-item-card reveal">
+                            <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Burrata</span>
-                                        <span class="menu-item-price">$20 / $24</span>
+                                        <span class="menu-item-name">Arancini al Ragù</span>
+                                        <span class="menu-item-price">$19</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">Crispy rice balls, traditional beef ragù, Evoo, mozzarella, tomato sauce, parmesan, rosemary pizza.</p>
                                 </div>
-                            </div> -->
+                            </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Salumi e Formaggi</span>
-                                        <span class="menu-item-price">$40</span>
+                                        <span class="menu-item-price">$24 / $48</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, tree nuts, wheat.</p>
+                                    <p class="menu-item-desc">Selection of Italian cured meat and cheeses, jam, honey, rosemary pizza. For 2.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Vitello Tonnato</span>
-                                        <span class="menu-item-price">$22</span>
+                                        <span class="menu-item-price">$23</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: eggs, fish.</p>
+                                    <p class="menu-item-desc">Veal, tuna sauce, caper, parmigiano, fried basil.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Nonna's Secret Meatballs</span>
-                                        <span class="menu-item-price">$19</span>
+                                        <span class="menu-item-price">$22</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">The Original Arancino Siciliano</span>
-                                        <span class="menu-item-price">$17</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
+                                    <p class="menu-item-desc">Beef meatballs, heart of fontina cheese, tomato sauce, Evoo, parmesan.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Carpaccio to Fall in Love</span>
-                                        <span class="menu-item-price">$25</span>
+                                        <span class="menu-item-price">$28</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk.</p>
+                                    <p class="menu-item-desc">Beef carpaccio, arugula, shaved parmigiano, Evoo, Calabrian chili.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Peppata de Vongole e Cozze</span>
-                                        <span class="menu-item-price">$19</span>
+                                        <span class="menu-item-name">Tartare di Tonno della Costa</span>
+                                        <span class="menu-item-price">$29</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: wheat.</p>
+                                    <p class="menu-item-desc">Yellowfin tuna tartare, avocado, blood orange, paprika aioli, lemon.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Fritto Misto della Costa</span>
-                                        <span class="menu-item-price">$29</span>
+                                        <span class="menu-item-price">$24 for 2</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, crustaceans, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Oliva Ascolana</span>
-                                        <span class="menu-item-price">$10</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Schiacciata</span>
-                                        <span class="menu-item-price">$6</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: wheat.</p>
+                                    <p class="menu-item-desc">Calamari, shrimp, zucchini, carrots, paprika aioli, lemon.</p>
                                 </div>
                             </div>
                         </div>
@@ -1414,9 +1378,36 @@
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Caesar Salad</span>
-                                        <span class="menu-item-price">$15</span>
+                                        <span class="menu-item-price">$17</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, fish, wheat, soy.</p>
+                                    <p class="menu-item-desc">Crispy romaine lettuce, homemade croutons, mozzarella fior di latte, parmigiano, basil oil, caesar dressing.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">The One from Capri</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Cherry tomatoes, mozzarella fior di latte, fresh basil, olives.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Tuna Niçoise</span>
+                                        <span class="menu-item-price">$29</span>
+                                    </div>
+                                    <p class="menu-item-desc">Lettuce, seared tuna, green beans, tomatoes, min egg, potatoes, cherry tomatoes, olives, vinaigrette.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Cool as a Little Cucumber</span>
+                                        <span class="menu-item-price">$16</span>
+                                    </div>
+                                    <p class="menu-item-desc">Avocado, European cucumber, Florida corn, cherry tomatoes, lemon vinaigrette.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
@@ -1425,58 +1416,40 @@
                                         <span class="menu-item-name">Little Flora Salad</span>
                                         <span class="menu-item-price">$12</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">Mesclun, heirloom cherry tomatoes, European cucumber, white balsamic vinaigrette.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">The One from Capri</span>
-                                        <span class="menu-item-price">$15</span>
+                                        <span class="menu-item-name">Make It a Meal</span>
+                                        <span class="menu-item-price">+$12-15</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Tuna Niçoise Salad</span>
-                                        <span class="menu-item-price">$29</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: eggs, fish.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Cool as a Cucumber Salad</span>
-                                        <span class="menu-item-price">$13</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Insalata di Mare</span>
-                                        <span class="menu-item-price">$26</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: crustaceans.</p>
+                                    <p class="menu-item-desc">Add Grilled Chicken, Grilled Shrimp, Salmon, or Steak.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="menu-category meal-dinner" id="dinner-pasta">
                         <h2 class="menu-category-title">The Pasta</h2>
-                        <p class="menu-category-sub">Handmade and generous.</p>
+                        <p class="menu-category-sub">Fresh pasta, always al dente.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Sundays at Nonna's Ragu</span>
+                                        <span class="menu-item-name">Sunday at Nonna's Ragù</span>
+                                        <span class="menu-item-price">$24</span>
+                                    </div>
+                                    <p class="menu-item-desc">Rigatoni, traditional slow-cooked ragù, parmesan.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Pesto Alla Genovese</span>
                                         <span class="menu-item-price">$21</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
+                                    <p class="menu-item-desc">Gemelli, fresh basil, pine nuts, parmesan, Evoo.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
@@ -1485,199 +1458,181 @@
                                         <span class="menu-item-name">Alla Vodka</span>
                                         <span class="menu-item-price">$23</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
+                                    <p class="menu-item-desc">Rigatoni, Calabrian chili, vodka sauce, crispy basil.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Sorrentina</span>
+                                        <span class="menu-item-price">$24</span>
+                                    </div>
+                                    <p class="menu-item-desc">Homemade gnocchi, tomato sauce, mozzarella, crispy basil.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Cacio e Pepe</span>
-                                        <span class="menu-item-price">$22</span>
+                                        <span class="menu-item-price">$23</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
+                                    <p class="menu-item-desc">Spaghetti, toasted black pepper, pecorino romano, Evoo.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Truffle Lovers Lasagna</span>
+                                        <span class="menu-item-price">$39</span>
+                                    </div>
+                                    <p class="menu-item-desc">Lasagna, pancetta, wild mushrooms, white truffle béchamel, fresh shaved truffle.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Carbonara</span>
-                                        <span class="menu-item-price">$24</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Amatriciana</span>
-                                        <span class="menu-item-price"> $26</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Pesto Genovese</span>
-                                        <span class="menu-item-price">$23</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, tree nuts, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Alla Sorrentina</span>
                                         <span class="menu-item-price">$25</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Truffle Lasagna</span>
-                                        <span class="menu-item-price">$28</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: milk, wheat.</p>
+                                    <p class="menu-item-desc">Spaghetti, guanciale D.O.P., egg yolk, pecorino romano, parmesan, black pepper.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Frutti di Mare</span>
-                                        <span class="menu-item-price">$32</span>
+                                        <span class="menu-item-price">$38</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: crustaceans, wheat.</p>
+                                    <p class="menu-item-desc">Spaghetti, mussels, clams, calamari, prawns, cherry tomatoes, garlic, white wine, Evoo.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Alfredo</span>
-                                        <span class="menu-item-price">$23</span>
+                                        <span class="menu-item-name">Amatriciana</span>
+                                        <span class="menu-item-price">$24</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
+                                    <p class="menu-item-desc">Rigatoni, tomato sauce, guanciale D.O.P., pecorino.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Alle Vongole</span>
-                                        <span class="menu-item-price">$25</span>
+                                        <span class="menu-item-name">Flora's Famous Alfredo</span>
+                                        <span class="menu-item-price">$26</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: wheat.</p>
+                                    <p class="menu-item-desc">Fettuccine, French butter, Parmigiano Vacche Rosse.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="menu-category meal-dinner" id="dinner-big-cuts">
                         <h2 class="menu-category-title">Big Cuts</h2>
-                        <p class="menu-category-sub">From the grill.</p>
+                        <p class="menu-category-sub">From the grill or from the sea, always iconic.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">The Gigante Milanese</span>
-                                        <span class="menu-item-price">$59</span>
+                                        <span class="menu-item-price">$36</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk, eggs, wheat.</p>
+                                    <p class="menu-item-desc">14 oz bone in veal cutlet milanese, arugula, cherry tomatoes, parmesan, Evoo, Lemon.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">The king of steaks</span>
-                                        <span class="menu-item-price">$160</span>
+                                        <span class="menu-item-name">The King of Steaks</span>
+                                        <span class="menu-item-price">$44</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">44 oz tomahawk, rosemary potatoes.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Ribeye</span>
-                                        <span class="menu-item-price">$48</span>
+                                        <span class="menu-item-price">$44</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">16 oz ribeye, served with a side of your choice.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Chicken Paillard</span>
-                                        <span class="menu-item-price">$22</span>
+                                        <span class="menu-item-price">$34</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">Chicken paillard, arugula, parmesan, cherry tomatoes, Evoo, Lemon.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Lamb Chops Scottadito</span>
-                                        <span class="menu-item-price">$46</span>
+                                        <span class="menu-item-name">Australian Lamb Chops</span>
+                                        <span class="menu-item-price">$50</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: fish.</p>
+                                    <p class="menu-item-desc">Australian lamb chops, served with mashed potatoes, demi glace.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Tagliata Rucola &amp; Grana</span>
-                                        <span class="menu-item-price">$46</span>
+                                        <span class="menu-item-name">Tagliata Rucola &amp; Parm</span>
+                                        <span class="menu-item-price">$48</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: milk.</p>
+                                    <p class="menu-item-desc">12 oz prime new york strip, arugula, shaved parmesan, Evoo, Lemon.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="menu-category meal-dinner" id="dinner-fresh-catches">
-                        <h2 class="menu-category-title">Fresh Catch</h2>
+                        <h2 class="menu-category-title">Fresh Catches</h2>
                         <p class="menu-category-sub">From the sea to your table.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Branzino</span>
-                                        <span class="menu-item-price">$40</span>
+                                        <span class="menu-item-name">Whole Grilled Branzino</span>
+                                        <span class="menu-item-price">$69</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: fish.</p>
+                                    <p class="menu-item-desc">Whole grilled Mediterranean branzino, Evoo, Lemon.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Atlantic Salmon</span>
-                                        <span class="menu-item-price">$34</span>
-                                    </div>
-                                    <p class="menu-item-desc">Contains: fish.</p>
-                                </div>
-                            </div>
-                            <div class="menu-item-card reveal">
-                                <div class="menu-item-body">
-                                    <div class="menu-item-header">
-                                        <span class="menu-item-name">Yellowfin Tuna</span>
+                                        <span class="menu-item-name">Salmon Lover</span>
                                         <span class="menu-item-price">$42</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: fish, soy, sesame.</p>
+                                    <p class="menu-item-desc">8 oz honey calabrian glazed salmon, mashed potatoes.</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Pistacchio Crusted Tuna</span>
+                                        <span class="menu-item-price">$60</span>
+                                    </div>
+                                    <p class="menu-item-desc">8 oz pistacchio crusted yellowfin served with sicilian caponata.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Shrimply The Best</span>
-                                        <span class="menu-item-price">$43</span>
+                                        <span class="menu-item-price">$39</span>
                                     </div>
-                                    <p class="menu-item-desc">Contains: crustaceans.</p>
+                                    <p class="menu-item-desc">Grilled scampi, cauliflower puree, heirloom cherry tomatoes, fried cappers.</p>
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
-                                        <span class="menu-item-name">Polpo Grigliato</span>
-                                        <span class="menu-item-price">$24</span>
+                                        <span class="menu-item-name">Polpo Fiction</span>
+                                        <span class="menu-item-price">$28</span>
                                     </div>
-                                    <p class="menu-item-desc"></p>
+                                    <p class="menu-item-desc">Grilled octopus, pan fried tomatoes, pickled fennel, paprika aioli.</p>
                                 </div>
                             </div>
                         </div>
@@ -2075,12 +2030,460 @@
                             </div>
                         </div>
                     </div>
-                    <div class="menu-category" id="antipasti">
+                    <div class="menu-category meal-bar" id="bar-aperitivo">
+                        <h2 class="menu-category-title">Aperitivo</h2>
+                        <p class="menu-category-sub">Let's get started. Bubbles, spritz, and negroni.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Bellini Rosso</span>
+                                        <span class="menu-item-price">$15</span>
+                                    </div>
+                                    <p class="menu-item-desc">Blood orange, Galliano L'Aperitivo, Prosecco. Bittersweet · Citrus · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">White Peach Bellini</span>
+                                        <span class="menu-item-price">$15</span>
+                                    </div>
+                                    <p class="menu-item-desc">White peach, Combier Liqueur d'Orange, Prosecco. Ripe · Peachy · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Piscine de Rosé</span>
+                                        <span class="menu-item-price">$16</span>
+                                    </div>
+                                    <p class="menu-item-desc">Miraval Rosé over ice, strawberry, peach. Crisp · Floral · Fresh</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Aperol Spritz</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Aperol, Disaronno Amaretto, Prosecco, soda. Orange · Almond · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Flora Spritz</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Sarti Rosa, Prosecco, lemon, soda. Tropical · Citrus · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Italicus Spritz</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Italicus, Prosecco, soda. Bergamot · Floral · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Limoncello Spritz</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Housemade Limoncello, Prosecco, soda. Lemon · Zesty · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Classico Negroni</span>
+                                        <span class="menu-item-price">$15</span>
+                                    </div>
+                                    <p class="menu-item-desc">Another Hendrick's Gin, Carpano Antica Vermouth, Campari. Bitter · Herbal · Orange</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Mezcal Bianco Negroni</span>
+                                        <span class="menu-item-price">$19</span>
+                                    </div>
+                                    <p class="menu-item-desc">400 Conejos Cuishe Mezcal, Cinzano Bianco, Salers Aperitif. Smoky · Herbal · Vanilla</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">The Boss Negroni</span>
+                                        <span class="menu-item-price">$27</span>
+                                    </div>
+                                    <p class="menu-item-desc">Monkey 47 Gin, Cocchi di Torino, Galliano L'Aperitivo, orange foam. Botanical · Bittersweet · Peppery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category meal-bar" id="bar-cocktails">
+                        <h2 class="menu-category-title">Flora Cocktails</h2>
+                        <p class="menu-category-sub">Time for fun.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Il Dottore N° 46</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Diplomático Exclusiva Rum, citrus cordial, pomegranate, lime, strawberry, cucumber, mint, ginger beer. Ginger · Anise · Berry</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Pandora</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Hendrick's Gin, St-Germain, Velvet Falernum, melon, lemon. Melon · Floral · Refreshing</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Bacio e Pepe</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Ilegal Joven Mezcal, Alma Tepec Chile Liqueur, pineapple, lime, honey. Pineapple · Smoky · Spicy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Capritini</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Beefeater Gin, Gray Whale Vodka, Cinzano Bianco, cherry tomato, mascarpone, basil, Calabrian chili oil. Savory · Tomato · Basil</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Smoked Flora Fashioned</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Guanciale Fat-Washed High West American Prairie Bourbon, fig demerara, black walnut bitters. Smoky · Fig · Savory</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Monkey Business</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Mijenta Reposado, Amontillado Sherry, banana & chocolate liqueurs. Banana · Sweet · Cocoa</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Monella</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Patrón Silver, Allspice Dram, mamey, lime, honey. Tropical · Spiced · Citrus</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Bergamot Westside</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Ketel One Citroen, Italicus, bergamot juice, mint, topped with Prosecco. Bergamot · Mint · Sparkling</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Grappa Sour</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Nardini Grappa Riserva, Warre's Otima 10 Year Tawny Port, lemon, vanilla. Tart · Vanilla · Silky</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">1608 Highball</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Bushmills Irish Whiskey, lemon, ginger bitters, topped with ginger beer. Crisp · Citrus · Ginger</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category meal-bar" id="bar-martinis">
+                        <h2 class="menu-category-title">Martinis</h2>
+                        <p class="menu-category-sub">A timeless affair.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Classic Martini</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Barr Hill Gin, Carpano Dry Vermouth. Crisp · Smooth · Botanical</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Dirty Martini</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Boatyard Double Gin, Dirty, Extra Dirty or Filthy. Briny · Savory · Crisp</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Lychee Martini</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Reyka Vodka, J.F. Haden's Lychee Liqueur, lemon. Floral · Lychee · Bright</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Appletini</span>
+                                        <span class="menu-item-price">$18</span>
+                                    </div>
+                                    <p class="menu-item-desc">Grey Goose La Poire, Green Apple Liqueur, lemon. Tart · Apple · Crisp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category meal-bar" id="bar-espresso-martinis">
+                        <h2 class="menu-category-title">Espresso Martini Collection</h2>
+                        <p class="menu-category-sub">A little indulgence.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Salted Caramel Biscotti</span>
+                                        <span class="menu-item-price">$22</span>
+                                    </div>
+                                    <p class="menu-item-desc">Ketel One Vodka, Mr. Black, Faretti Biscotti, salted caramel rum cream, espresso. Caramel · Nutty · Salted</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Pistachio Mint</span>
+                                        <span class="menu-item-price">$22</span>
+                                    </div>
+                                    <p class="menu-item-desc">Ketel One Vodka, Mr. Black, Branca Menta, chocolate, pistachio orgeat, espresso. Mint · Chocolate · Nutty</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Seasonal Signature</span>
+                                        <span class="menu-item-price">$22</span>
+                                    </div>
+                                    <p class="menu-item-desc">Ketel One Vodka, Mr. Black, Frangelico, pumpkin spice, espresso. Rich · Pumpkin · Spiced</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Espresso Martini Flight</span>
+                                        <span class="menu-item-price">$33</span>
+                                    </div>
+                                    <p class="menu-item-desc">A tasting of all three espresso martinis, served in 4 oz coupes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category meal-bar" id="bar-beer">
+                        <h2 class="menu-category-title">Beer</h2>
+                        <p class="menu-category-sub">On draft and by the bottle.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Peroni</span>
+                                        <span class="menu-item-price">$8</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Michelob Ultra</span>
+                                        <span class="menu-item-price">$7</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Flora Light Lager</span>
+                                        <span class="menu-item-price">$9</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Corona</span>
+                                        <span class="menu-item-price">$7</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Heineken</span>
+                                        <span class="menu-item-price">$8</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Blue Moon</span>
+                                        <span class="menu-item-price">$8</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Stella Artois</span>
+                                        <span class="menu-item-price">$8</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Flora West Coast IPA</span>
+                                        <span class="menu-item-price">$9</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Channel Marker IPA</span>
+                                        <span class="menu-item-price">$9</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Peroni 0.0</span>
+                                        <span class="menu-item-price">$7</span>
+                                    </div>
+                                    <p class="menu-item-desc"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-category meal-bar" id="bar-wine">
+                        <h2 class="menu-category-title">Wine by the Glass</h2>
+                        <p class="menu-category-sub">6 oz pour.</p>
+                        <div class="menu-grid">
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Prosecco - Bisol Jeio</span>
+                                        <span class="menu-item-price">$13</span>
+                                    </div>
+                                    <p class="menu-item-desc">Veneto, Italy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Pinot Grigio - La Vis</span>
+                                        <span class="menu-item-price">$14</span>
+                                    </div>
+                                    <p class="menu-item-desc">Trentino, Italy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Verdicchio - Velenosi Villa Angela</span>
+                                        <span class="menu-item-price">$16</span>
+                                    </div>
+                                    <p class="menu-item-desc">Marche, Italy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Sauvignon Blanc - Château de Sancerre</span>
+                                        <span class="menu-item-price">$14</span>
+                                    </div>
+                                    <p class="menu-item-desc">Loire Valley, France</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Miraval Rosé</span>
+                                        <span class="menu-item-price">$15</span>
+                                    </div>
+                                    <p class="menu-item-desc">Côtes de Provence, France</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Montepulciano - Cantina Valle Tritana</span>
+                                        <span class="menu-item-price">$13</span>
+                                    </div>
+                                    <p class="menu-item-desc">Abruzzo, Italy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Nero d'Avola - Feudo Montoni</span>
+                                        <span class="menu-item-price">$16</span>
+                                    </div>
+                                    <p class="menu-item-desc">Sicily, Italy</p>
+                                </div>
+                            </div>
+                            <div class="menu-item-card reveal">
+                                <div class="menu-item-body">
+                                    <div class="menu-item-header">
+                                        <span class="menu-item-name">Chianti Classico - Cafaggio Riserva</span>
+                                        <span class="menu-item-price">$17</span>
+                                    </div>
+                                    <p class="menu-item-desc">Tuscany, Italy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                         <h2 class="menu-category-title">Antipasti</h2>
                         <p class="menu-category-sub">To begin, small plates made for sharing.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Burrata & Tomato</span>
@@ -2090,7 +2493,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Beef Carpaccio</span>
@@ -2100,7 +2502,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8066.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Prosciutto & Melon</span>
@@ -2110,7 +2511,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Crispy Calamari</span>
@@ -2120,7 +2520,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8068.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Baked Arancini</span>
@@ -2130,7 +2529,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">House Mix</span>
@@ -2140,7 +2538,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8070.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Grilled Octopus</span>
@@ -2150,7 +2547,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8071.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Mixed Fry</span>
@@ -2160,7 +2556,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8072.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Burrata & Fig</span>
@@ -2170,7 +2565,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8073.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Tuscan Crostini</span>
@@ -2187,7 +2581,6 @@
                         <p class="menu-category-sub">Strands, shapes, and house-made sauces from the heart of the kitchen.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Truffle Tagliatelle</span>
@@ -2197,7 +2590,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Vodka Rigatoni</span>
@@ -2207,7 +2599,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8066.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Ricotta Ravioli</span>
@@ -2217,7 +2608,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Ragù Pappardelle</span>
@@ -2227,7 +2617,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8068.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Amalfi Gnocchi</span>
@@ -2237,7 +2626,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Spaghetti Carbonara</span>
@@ -2247,7 +2635,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8070.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Linguine with Clams</span>
@@ -2257,7 +2644,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8071.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Spring Fusilli</span>
@@ -2267,7 +2653,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8072.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">House Lasagna</span>
@@ -2277,7 +2662,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8073.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Cacio e Pepe</span>
@@ -2294,7 +2678,6 @@
                         <p class="menu-category-sub">Verdure fresche, luminose e prodotti di stagione.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Arugula Salad</span>
@@ -2304,7 +2687,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Classic Caesar</span>
@@ -2314,7 +2696,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Beet & Burrata</span>
@@ -2324,7 +2705,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8066.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Citrus Garden</span>
@@ -2334,7 +2714,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Italian Chopped</span>
@@ -2344,7 +2723,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8068.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Radicchio & Pear</span>
@@ -2361,7 +2739,6 @@
                         <p class="menu-category-sub">Generous center-of-plate choices, grilled and finished simply.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Beef Filet</span>
@@ -2371,7 +2748,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Fiorentina Steak</span>
@@ -2381,7 +2757,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8070.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Braised Short Rib</span>
@@ -2391,7 +2766,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8071.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Sausage & Peppers</span>
@@ -2401,7 +2775,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8072.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Osso Buco</span>
@@ -2411,7 +2784,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Herb Roasted Chicken</span>
@@ -2428,7 +2800,6 @@
                         <p class="menu-category-sub">From the sea, cooked with honesty and restraint.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Roasted Branzino</span>
@@ -2438,7 +2809,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8073.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Lemon Salmon</span>
@@ -2448,7 +2818,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Grilled Shrimp</span>
@@ -2458,7 +2827,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Baked Sardines</span>
@@ -2468,7 +2836,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Seared Snapper</span>
@@ -2485,7 +2852,6 @@
                         <p class="menu-category-sub">Simple, generous accompaniments to share.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Roasted Potatoes</span>
@@ -2495,7 +2861,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Broccolini</span>
@@ -2505,7 +2870,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8066.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Truffle Fries</span>
@@ -2515,7 +2879,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Cacio e Pepe Fries</span>
@@ -2525,7 +2888,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8068.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Grilled Asparagus</span>
@@ -2535,7 +2897,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Rosemary Focaccia</span>
@@ -2552,7 +2913,6 @@
                         <p class="menu-category-sub">Wood-fired pies with a light crust and seasonal toppings.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Margherita</span>
@@ -2562,7 +2922,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8070.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Mushroom & Truffle</span>
@@ -2572,7 +2931,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8071.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Spicy Pepperoni</span>
@@ -2582,7 +2940,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Quattro Formaggi</span>
@@ -2592,7 +2949,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8072.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Prosciutto & Arugula</span>
@@ -2602,7 +2958,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8070.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Potato Bianca</span>
@@ -2612,7 +2967,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8073.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Napoletana</span>
@@ -2622,7 +2976,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Diavola</span>
@@ -2632,7 +2985,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8071.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Pesto & Burrata</span>
@@ -2649,7 +3001,6 @@
                         <p class="menu-category-sub">One sweet finish, served with warmth and beauty.</p>
                         <div class="menu-grid">
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8064.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Classic Tiramisù</span>
@@ -2659,7 +3010,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8065.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Vanilla Pudding</span>
@@ -2669,7 +3019,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8066.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Espresso Float</span>
@@ -2679,7 +3028,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Cannoli</span>
@@ -2689,7 +3037,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8068.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Chocolate Torte</span>
@@ -2699,7 +3046,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8069.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Lemon Tart</span>
@@ -2709,7 +3055,6 @@
                                 </div>
                             </div>
                             <div class="menu-item-card reveal">
-                                <div class="menu-item-img" style="background-image: url('img/realflora/IMG_8067.jpg');"></div>
                                 <div class="menu-item-body">
                                     <div class="menu-item-header">
                                         <span class="menu-item-name">Pasticciotto</span>
@@ -3126,7 +3471,7 @@
             link.addEventListener('click', (event) => {
                 event.preventDefault();
                 menuSection.classList.add('menu-open');
-                menuSection.dataset.meal = ['brunch', 'dinner'].find((meal) => target.classList.contains('meal-' + meal)) || '';
+                menuSection.dataset.meal = ['brunch', 'dinner', 'bar'].find((meal) => target.classList.contains('meal-' + meal)) || '';
                 target.openCategory();
                 target.scrollIntoView({ behavior: 'smooth', block: 'start' });
             });
